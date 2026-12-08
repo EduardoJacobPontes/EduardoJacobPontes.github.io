@@ -25,9 +25,9 @@
   :root { --ink:#000; --text:#1f1f1f; --mute:#3e3e3e; --blue:#1e78e0; --rule:#000; --dot:#c9c9c9; --paper:#fff; }
   * { box-sizing:border-box; margin:0; padding:0; }
   html { background:#e5e7eb; }
-  body { font-family:Inter,"Segoe UI",Arial,sans-serif; font-size:8.9pt; line-height:11.5pt; color:var(--text); background:#e5e7eb;
+  body { font-family:Inter,"Segoe UI",Arial,sans-serif; font-size:8.9pt; line-height:11.3pt; color:var(--text); background:#e5e7eb;
          -webkit-print-color-adjust:exact; print-color-adjust:exact; text-rendering:geometricPrecision; font-kerning:normal; font-variant-ligatures:none; }
-  .page { width:210mm; min-height:297mm; margin:24px auto; padding:18pt 32pt 2pt; background:var(--paper); box-shadow:0 2px 18px rgba(0,0,0,.12); }
+  .page { width:210mm; min-height:297mm; margin:24px auto; padding:15pt 32pt 2pt; background:var(--paper); box-shadow:0 2px 18px rgba(0,0,0,.12); }
   a { color:inherit; text-decoration:none; }
   a.cl { text-decoration:underline; text-decoration-color:#1e78e0; text-decoration-thickness:0.6pt; text-underline-offset:1.6pt; }
   b, strong { font-weight:700; color:var(--ink); }
@@ -43,7 +43,7 @@
   svg.f { fill:var(--blue); stroke:none; }
 
   h2 { font-family:Bitter,Cambria,Georgia,serif; font-size:12pt; line-height:14pt; font-weight:700; color:var(--ink); text-transform:uppercase;
-       margin-top:5pt; padding-bottom:1pt; border-bottom:2.2pt solid var(--rule); margin-bottom:4.5pt; }
+       margin-top:4.5pt; padding-bottom:1pt; border-bottom:2.2pt solid var(--rule); margin-bottom:4.5pt; }
   p { hyphens:none; }
 
   .entry-title { font-family:Bitter,Cambria,Georgia,serif; font-size:10.5pt; line-height:13pt; color:var(--ink); }
@@ -60,10 +60,10 @@
   ul.b li::marker { color:var(--ink); font-size:9pt; }
   .tech { color:var(--mute); font-size:8.5pt; }
 
-  .proj { border-bottom:.9pt dashed var(--dot); padding:1.8pt 0 2.2pt; }
+  .proj { border-bottom:.9pt dashed var(--dot); padding:1.5pt 0 1.8pt; }
   .proj:first-of-type { padding-top:0; }
   .proj:last-child { border-bottom:0; padding-bottom:0; }
-  .proj .top { display:flex; justify-content:space-between; align-items:baseline; gap:10pt; }
+  .proj .top { display:flex; justify-content:flex-start; align-items:baseline; gap:7pt; }
   .proj .links { font-size:8.6pt; font-weight:700; white-space:nowrap; display:inline-flex; gap:5pt; }
   .proj .links a { color:var(--blue); display:inline-flex; align-items:center; gap:3pt; }
   .proj .yr { font-family:Inter,sans-serif; font-size:8.6pt; color:var(--mute); }
@@ -108,49 +108,52 @@
 
   <header>
     <h1>Eduardo Jacob Pontes</h1>
-    <div class="headline">Estágio em Engenharia de Software | Back-end, Dados e Automação | Python · SQL</div>
+    <div class="headline">Estágio em Engenharia de Software | Back-end, Dados, IA e Automação | Python · SQL</div>
     <div class="contact">Rio de Janeiro, RJ<span class="sep">•</span><a href="https://wa.me/5521990200770">+55 (21) 99020-0770</a><span class="sep">•</span><a href="mailto:dudujpontes@gmail.com">dudujpontes@gmail.com</a><span class="sep">•</span><a href="https://github.com/EduardoJacobPontes">github.com/EduardoJacobPontes</a><br><a href="https://www.linkedin.com/in/eduardo-jacob-pontes-574b0b2b5">linkedin.com/in/eduardo-jacob-pontes-574b0b2b5</a><span class="sep">•</span>Portfólio: <a href="https://eduardojacobpontes.github.io/">eduardojacobpontes.github.io</a></div>
   </header>
 
   <section>
     <h2>Resumo</h2>
-    <p>Estudante de Engenharia de Software no Ibmec (conclusão em 12/2027) e estagiário na InvestSmart XP, onde desenvolvo sistemas em produção usados por mais de 900 pessoas: aplicações web em Python e Flask, dados em SQL e Amazon Redshift, painéis de BI, automações e IA generativa com LLMs. Entrego com testes automatizados, segurança de dados e resultado medido: 20 horas/mês de trabalho manual eliminadas e um painel 600x mais rápido. Foco em back-end, dados e IA.</p>
+    <p>Estudante de Engenharia de Software no Ibmec (6º período, conclusão em 12/2027) com experiência prática em back-end, dados e IA. Mantenho em produção aplicações web em Python e Flask, SQL no Amazon Redshift, dashboards de BI e automações que atendem mais de 900 assessores de investimentos. Na faculdade, construí APIs REST em Spring Boot e FastAPI, um app Android em Kotlin e algoritmos de grafos. Uso Git, testes automatizados, CI/CD e Docker.</p>
   </section>
 
   <section>
     <h2>Experiência Profissional</h2>
     <div class="entry-title">Estagiário de Engenharia de Software</div>
     <div class="orgrow"><span class="org">InvestSmart XP</span><span class="meta">04/2026 – atual | Rio de Janeiro, RJ</span></div>
-    <div class="ctx">Escritório credenciado da XP Investimentos, com mais de R$ 32 bi sob custódia. Time de Performance e Tecnologia.</div>
+    <div class="ctx">Assessoria de investimentos credenciada à XP, com mais de R$ 32 bilhões sob custódia. Time de Performance e Tecnologia.</div>
     <ul class="b">
-      <li>Desenvolvi o <b>Smart Ranking</b> (Python, Flask, Amazon Redshift, Bitrix24), portal web que substituiu cerca de 10 rankings semanais em print por painéis ao vivo com histórico e eliminou <b>cerca de 20 horas por mês</b> de trabalho manual.</li>
-      <li>Otimizei o Smart Ranking: reduzi o tempo de resposta de <b>10 s para 15 ms</b> e a memória de <b>192 MB para 66 MB</b> com cache pré-calculado, protegi dados com criptografia Fernet e garanti qualidade com <b>99 testes automatizados</b> e deploy contínuo.</li>
-      <li>Construí o BI da mesa de alocação e da Mesa Premium (Python, SQL, pandas): migrei planilhas locais para banco de dados, com atualização automática e histórico diário, e criei <b>8 indicadores inéditos</b> sobre <b>mais de 5 mil demandas</b>, contribuindo para o ganho de produtividade do setor no 4º trimestre de 2026.</li>
-      <li>Automatizei relatórios personalizados por e-mail via Microsoft Graph API (Python, pandas) para <b>mais de 900 assessores</b> por rodada e 107 líderes de 3 diretorias por semana, com <b>mais de 64 mil e-mails</b> enviados desde 04/2026.</li>
-      <li>Prototipei um robô de IA no WhatsApp (Claude API, Flask, python-pptx) que entrega ao gestor a reunião da equipe pronta em PowerPoint, com 1 slide de foco por integrante e números calculados no Data Warehouse, não pela IA.</li>
-      <li>Automatizei <b>6 estudos para a diretoria</b> (SQL, ETL, Power BI), como ROA, PL, custódia, captação e risco de churn, e documentei as cargas do Data Warehouse.</li>
+      <li>Desenvolvi o <b>Smart Ranking</b> (Python, Flask, AWS Redshift, Power BI), BI diário da mesa de alocação: trocou cerca de 10 rankings semanais por dashboards ao vivo com histórico de campanhas e cortou <b>cerca de 20 h/mês</b> de trabalho manual.</li>
+      <li>Otimizei o Smart Ranking: abertura do painel de <b>10 s para 15 ms</b> e memória de <b>192 MB para 66 MB</b> com cache, criptografia AES-128, <b>99 testes automatizados</b> (pytest) e CI/CD: Docker e deploy automático no Render a cada git push.</li>
+      <li>Construí o BI da mesa de alocação (especialistas que montam as carteiras dos clientes) e da Mesa Premium (Python, SQL, pandas): migrei planilhas para banco de dados com histórico diário e criei <b>8 indicadores</b> (conversão, receita prevista x realizada, SLA de atendimento) sobre <b>mais de 5 mil demandas</b>.</li>
+      <li>Criei um motor de e-mails (Python, Graph API, OAuth2) com modo de teste, retentativa e log, que envia a cada pessoa o próprio relatório: <b>mais de 900 assessores</b> por envio, 107 líderes por semana e <b>mais de 64 mil e-mails</b>.</li>
+      <li>Prototipei um robô de IA no WhatsApp, em testes (Claude API, Flask, python-pptx), que entrega ao gestor a reunião do time em PowerPoint, com 1 slide por integrante e números do Data Warehouse, nunca da IA.</li>
+      <li>Automatizei <b>6 estudos para a liderança</b> (SQL, Redshift, ETL, python-pptx) em PowerPoint: receita sobre patrimônio (ROA), patrimônio sob custódia (PL), renda variável, filiais e retenção; documentei as cargas do Data Warehouse.</li>
     </ul>
   </section>
 
   <section>
     <h2>Formação Acadêmica</h2>
-    <div class="entry-title">Bacharelado em Engenharia de Software</div>
-    <div class="orgrow"><span class="org">Ibmec</span><span class="meta">01/2024 – 12/2027 (previsão) | Rio de Janeiro, RJ</span></div>
+    <div class="orgrow"><span><span class="entry-title">Bacharelado em Engenharia de Software</span> | <span class="org">Ibmec</span></span><span class="meta">01/2024 – 12/2027 (previsão) | Rio de Janeiro, RJ</span></div>
   </section>
 
   <section>
     <h2>Projetos</h2>
     <div class="proj">
-      <div class="top"><span class="entry-title">SmartNet Analyzer <span class="yr">(2026)</span></span><span class="links"><a href="https://eduardojacobpontes.github.io/SmartNet-Analyzer/">Demo</a> · <a href="https://github.com/EduardoJacobPontes/SmartNet-Analyzer">GitHub</a></span></div>
-      <p>Rotas e resiliência da malha viária de uma cidade com Dijkstra, Kruskal, BFS e DFS em JavaScript, validados por testes.</p>
+      <div class="top"><span class="entry-title">App de Biblioteca: Android + API <span class="yr">(06/2026)</span></span><span class="links"><a href="https://github.com/EduardoJacobPontes/APP-LIBRARY-LOANS-ANDROID">github.com/EduardoJacobPontes/APP-LIBRARY-LOANS-ANDROID</a></span></div>
+      <p>App Android em Kotlin (Retrofit, RecyclerView, 6 telas) que consome API REST própria em FastAPI, SQLAlchemy e SQLite.</p>
     </div>
     <div class="proj">
-      <div class="top"><span class="entry-title">Sistema de Biblioteca <span class="yr">(2026)</span></span><span class="links"><a href="https://github.com/EduardoJacobPontes/API-LIBRARY-LOANS-SPRING-BOOT">GitHub</a></span></div>
-      <p>API REST em Java 17/Spring Boot (DTO, Swagger/OpenAPI, MySQL) e FastAPI, consumida por app Android em Kotlin.</p>
+      <div class="top"><span class="entry-title">APIs REST em Spring Boot <span class="yr">(05/2026 – 06/2026)</span></span><span class="links"><a href="https://github.com/EduardoJacobPontes/API-LIBRARY-LOANS-SPRING-BOOT">github.com/EduardoJacobPontes/API-LIBRARY-LOANS-SPRING-BOOT</a></span></div>
+      <p>Java 17 com SOLID: empréstimos de livros (DTO, padrão Strategy, Swagger) e <a class="cl" href="https://github.com/EduardoJacobPontes/API-STUDENT-CRUD-SPRING-BOOT">CRUD de alunos</a> (Spring Data JPA, MySQL).</p>
     </div>
     <div class="proj">
-      <div class="top"><span class="entry-title">Gestão de Elenco <span class="yr">(2024–2025)</span></span><span class="links"><a href="https://eduardojacobpontes.github.io/PROJETO-DEV-WEB/">Site no ar</a> · <a href="https://github.com/EduardoJacobPontes/PROJETO-DEV-WEB">GitHub</a></span></div>
-      <p>SPA em JavaScript com API REST e senhas protegidas por hash SHA-256.</p>
+      <div class="top"><span class="entry-title"><a href="https://eduardojacobpontes.github.io/SmartNet-Analyzer/">SmartNet Analyzer</a> <span class="yr">(10/2026)</span></span><span class="links"><a href="https://github.com/EduardoJacobPontes/SmartNet-Analyzer">github.com/EduardoJacobPontes/SmartNet-Analyzer</a></span></div>
+      <p>Grafo da malha viária (demo online): Dijkstra, Kruskal, BFS e DFS em JavaScript, com fuzz testing em 3.000 grafos.</p>
+    </div>
+    <div class="proj">
+      <div class="top"><span class="entry-title"><a href="https://eduardojacobpontes.github.io/PROJETO-DEV-WEB/">Gestão de Elenco</a> <span class="yr">(11/2024)</span></span><span class="links"><a href="https://github.com/EduardoJacobPontes/PROJETO-DEV-WEB">github.com/EduardoJacobPontes/PROJETO-DEV-WEB</a></span></div>
+      <p>Aplicação de página única (SPA) em JavaScript que consome a API do elenco do Botafogo, com filtro e acesso por senha.</p>
     </div>
     <div class="proj"><span class="entry-title">Detector de Capacetes <span class="yr">(2025)</span></span> · visão computacional e deep learning em Python para detectar o uso de EPI em imagens.</div>
     <div class="proj"><span class="entry-title">Travel Planner AI <span class="yr">(2025)</span></span> · planejador de viagens com LLMs; pitch apresentado a investidores no Ibmec.</div>
@@ -160,17 +163,17 @@
     <h2>Habilidades Técnicas</h2>
     <ul class="sk">
       <li><b>Linguagens e front-end:</b> Python, SQL, TypeScript, JavaScript, Java, Kotlin, C++, HTML, CSS, React, React Native, Android</li>
-      <li><b>Back-end e APIs:</b> Flask, FastAPI, Spring Boot, Node.js, APIs REST, Swagger/OpenAPI, Microsoft Graph API</li>
+      <li><b>Back-end e APIs:</b> Flask, FastAPI, Spring Boot (JPA), Node.js, APIs REST, Swagger/OpenAPI, Microsoft Graph API, OAuth2</li>
       <li><b>Dados e BI:</b> Amazon Redshift (AWS), PostgreSQL, MySQL, SQLite, pandas, ETL, Data Warehouse, Power BI (DAX), Excel</li>
       <li><b>IA:</b> IA generativa, LLMs (Claude API), agentes de IA, machine learning, deep learning, visão computacional</li>
-      <li><b>Práticas:</b> Git/GitHub, testes automatizados (pytest), Clean Code, SOLID, Scrum (metodologias ágeis), criptografia, LGPD</li>
+      <li><b>Práticas:</b> Git/GitHub, Docker, CI/CD, POO, estruturas de dados, algoritmos, pytest, Clean Code, SOLID, Scrum, LGPD</li>
     </ul>
   </section>
 
   <section>
     <h2>Certificações</h2>
     <ul class="sk">
-      <li><b class="k">Cisco Networking Academy:</b> <a class="cl" href="https://eduardojacobpontes.github.io/img/certs/cisco-networking-basics.jpg">Networking Basics</a> (10/2025), <a class="cl" href="https://eduardojacobpontes.github.io/img/certs/cisco-networking-devices.jpg">Networking Devices and Initial Configuration</a> (11/2025), <a class="cl" href="https://eduardojacobpontes.github.io/img/certs/cisco-packet-tracer-exploring.jpg">Exploring Networking with Cisco Packet Tracer</a> (09/2025), <a class="cl" href="https://eduardojacobpontes.github.io/img/certs/cisco-packet-tracer-comecando.jpg">Getting Started with Cisco Packet Tracer</a> (11/2025)</li>
+      <li><b class="k">Cisco Networking Academy:</b> <span style="white-space:nowrap"><a class="cl" href="https://eduardojacobpontes.github.io/img/certs/cisco-networking-basics.jpg">Networking Basics</a> (10/2025)</span>, <span style="white-space:nowrap"><a class="cl" href="https://eduardojacobpontes.github.io/img/certs/cisco-networking-devices.jpg">Networking Devices and Initial Configuration</a> (11/2025)</span>, <span style="white-space:nowrap"><a class="cl" href="https://eduardojacobpontes.github.io/img/certs/cisco-packet-tracer-exploring.jpg">Exploring Networking with Cisco Packet Tracer</a> (09/2025)</span>, <span style="white-space:nowrap"><a class="cl" href="https://eduardojacobpontes.github.io/img/certs/cisco-packet-tracer-comecando.jpg">Getting Started with Cisco Packet Tracer</a> (11/2025)</span></li>
       <li><b class="k">Oracle Academy:</b> Java Foundations (06/2025)</li>
       <li><b class="k">Fundação Bradesco:</b> <a class="cl" href="https://eduardojacobpontes.github.io/img/certs/bradesco-power-bi.jpg">Análise de Dados com Power BI</a> (11/2025), <a class="cl" href="https://eduardojacobpontes.github.io/img/certs/bradesco-modelagem-dados.jpg">Modelagem de Dados</a> (04/2025)</li>
       <li><b class="k">Ibmec:</b> Desenvolvimento Web, Desenvolvimento Front-End e Desenvolvimento Back-End, nível intermediário (2024–2025)</li>
