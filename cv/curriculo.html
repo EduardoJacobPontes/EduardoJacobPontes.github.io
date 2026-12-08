@@ -5,151 +5,101 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eduardo Jacob Pontes — Currículo</title>
 <link rel="icon" href="../img/logo-ejp.svg" type="image/svg+xml">
-<meta name="description" content="Currículo de Eduardo Jacob Pontes: Engenharia de Software, dados, automação e Inteligência Artificial aplicada. Time de tecnologia da InvestSmart XP. Rio de Janeiro.">
+<meta name="description" content="Currículo de Eduardo Jacob Pontes: estudante de Engenharia de Software (Ibmec) e estagiário de Engenharia de Software na InvestSmart XP. Back-end, dados, automação e IA aplicada com Python e SQL. Rio de Janeiro.">
 <meta name="author" content="Eduardo Jacob Pontes">
 <link rel="canonical" href="https://eduardojacobpontes.github.io/cv/curriculo.html">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://eduardojacobpontes.github.io/cv/curriculo.html">
 <meta property="og:title" content="Eduardo Jacob Pontes — Currículo">
-<meta property="og:description" content="Engenharia de Software, dados, automação e Inteligência Artificial aplicada. Python, SQL e TypeScript.">
+<meta property="og:description" content="Engenharia de Software, back-end, dados e automação. Python e SQL.">
 <meta property="og:image" content="https://eduardojacobpontes.github.io/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-  @page { size: A4; margin: 0; }
-  :root {
-    --ink: #0b1324;
-    --text: #1f2937;
-    --contact: #374151;
-    --mute: #4b5563;
-    --teal: #0f766e;
-    --teal-dark: #064e3b;
-    --rule: #99f6e4;
-    --box: #ecfdf5;
-    --paper: #ffffff;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { background: #e5e7eb; }
-  body {
-    font-family: Calibri, Carlito, "Segoe UI", Arial, sans-serif;
-    font-size: 9.64pt;
-    line-height: 12pt;
-    color: var(--text);
-    background: #e5e7eb;
-    text-rendering: geometricPrecision;
-    font-kerning: normal;
-    font-variant-ligatures: none;
-    font-feature-settings: "liga" 0, "clig" 0;
-    -webkit-print-color-adjust: exact;
-    print-color-adjust: exact;
-  }
-  .page {
-    width: 210mm;
-    min-height: 297mm;
-    margin: 24px auto;
-    padding: 26.3pt 34pt 0 34pt;
-    background: var(--paper);
-    box-shadow: 0 2px 18px rgba(0,0,0,.12);
-  }
-  a { color: inherit; text-decoration: none; }
-  b, strong { font-weight: 700; color: var(--ink); }
+  @font-face { font-family:"Bitter"; src:url("fonts/Bitter-400.ttf") format("truetype"); font-weight:400; }
+  @font-face { font-family:"Bitter"; src:url("fonts/Bitter-700.ttf") format("truetype"); font-weight:700; }
+  @font-face { font-family:"Inter"; src:url("fonts/Inter-400.ttf") format("truetype"); font-weight:400; }
+  @font-face { font-family:"Inter"; src:url("fonts/Inter-600.ttf") format("truetype"); font-weight:600; }
+  @font-face { font-family:"Inter"; src:url("fonts/Inter-700.ttf") format("truetype"); font-weight:700; }
+  @page { size:A4; margin:0; }
+  :root { --ink:#000; --text:#1f1f1f; --mute:#3e3e3e; --blue:#1e78e0; --rule:#000; --dot:#c9c9c9; --paper:#fff; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html { background:#e5e7eb; }
+  body { font-family:Inter,"Segoe UI",Arial,sans-serif; font-size:8.9pt; line-height:11.5pt; color:var(--text); background:#e5e7eb;
+         -webkit-print-color-adjust:exact; print-color-adjust:exact; text-rendering:geometricPrecision; font-kerning:normal; font-variant-ligatures:none; }
+  .page { width:210mm; min-height:297mm; margin:24px auto; padding:18pt 32pt 2pt; background:var(--paper); box-shadow:0 2px 18px rgba(0,0,0,.12); }
+  a { color:inherit; text-decoration:none; }
+  b, strong { font-weight:700; color:var(--ink); }
+  .serif { font-family:Bitter,Cambria,Georgia,serif; }
 
-  /* Cabeçalho */
-  h1 {
-    font-size: 22pt;
-    line-height: 26pt;
-    font-weight: 700;
-    color: var(--ink);
-    letter-spacing: -0.1pt;
-  }
-  .headline {
-    font-size: 10.6pt;
-    line-height: 13pt;
-    font-weight: 700;
-    color: var(--teal);
-    margin-top: 2.2pt;
-  }
-  .contact {
-    font-size: 9.1pt;
-    line-height: 11.2pt;
-    color: var(--contact);
-    margin-top: 4pt;
-  }
-  .portfolio {
-    display: flex;
-    align-items: center;
-    height: 20pt;
-    margin-top: 4pt;
-    padding-left: 8pt;
-    background: var(--box);
-    border-left: 2.6pt solid var(--teal);
-    font-size: 9.7pt;
-    color: var(--teal-dark);
-  }
-  .portfolio a { font-weight: 700; color: var(--teal); }
+  h1 { font-family:Bitter,Cambria,Georgia,serif; font-size:22pt; line-height:24pt; font-weight:700; color:var(--ink); text-transform:uppercase; }
+  .headline { font-family:Bitter,Cambria,Georgia,serif; font-size:10.4pt; line-height:13pt; font-weight:700; color:var(--blue); margin-top:1pt; }
+  .contact { margin-top:4.5pt; font-size:8.8pt; line-height:12pt; color:var(--ink); }
+  .contact a { font-weight:600; white-space:nowrap; }
+  .sep { color:#8a8a8a; padding:0 5pt; }
+  .contact span { display:inline-flex; align-items:center; gap:3.5pt; }
+  svg.i { width:8.6pt; height:8.6pt; flex:none; fill:none; stroke:var(--blue); stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round; }
+  svg.f { fill:var(--blue); stroke:none; }
 
-  /* Seções */
-  h2 {
-    font-size: 10.2pt;
-    line-height: 12pt;
-    font-weight: 700;
-    color: var(--teal);
-    text-transform: uppercase;
-    letter-spacing: 0.07em;
-    margin-top: 8pt;
-    padding-bottom: 2.4pt;
-    border-bottom: 1pt solid var(--rule);
-    margin-bottom: 1.2pt;
-  }
-  p { hyphens: none; }
-  ul { list-style: disc outside; padding-left: 11.7pt; }
-  li { margin-bottom: 2pt; }
-  li:last-child { margin-bottom: 0; }
-  li::marker { font-size: 8pt; color: var(--ink); }
+  h2 { font-family:Bitter,Cambria,Georgia,serif; font-size:12pt; line-height:14pt; font-weight:700; color:var(--ink); text-transform:uppercase;
+       margin-top:5pt; padding-bottom:1pt; border-bottom:2.2pt solid var(--rule); margin-bottom:4.5pt; }
+  p { hyphens:none; }
 
-  .role {
-    display: flex;
-    justify-content: space-between;
-    align-items: baseline;
-    gap: 10pt;
-  }
-  .role .when { color: var(--mute); white-space: nowrap; }
-  .org {
-    font-style: italic;
-    font-size: 9.6pt;
-    color: var(--mute);
-    margin-top: 0.7pt;
-    margin-bottom: 1.5pt;
-  }
-  .desc { font-size: 9.6pt; color: var(--mute); margin-bottom: 1.5pt; }
-  .org + .desc { margin-top: -1pt; }
-  .job + .job { margin-top: 7pt; }
-  .date { font-size: 9pt; color: var(--teal); }
+  .entry-title { font-family:Bitter,Cambria,Georgia,serif; font-size:10.5pt; line-height:13pt; color:var(--ink); }
+  .org { font-weight:700; color:var(--blue); font-size:9.4pt; line-height:12pt; }
+  .orgrow { display:flex; justify-content:space-between; align-items:baseline; gap:10pt; margin-top:.5pt; }
+  .orgrow .meta { margin-top:0; }
+  .meta { display:flex; flex-wrap:wrap; column-gap:12pt; font-size:8.4pt; line-height:11pt; color:var(--mute); margin-top:1.5pt; }
+  .meta span { display:inline-flex; align-items:center; gap:3pt; }
+  .meta svg.i { stroke:var(--mute); width:8pt; height:8pt; }
+  .ctx { font-size:8.9pt; color:var(--mute); margin-top:2pt; }
 
-  a.lk { color: var(--teal); font-weight: 700; text-decoration: underline; text-decoration-thickness: 0.5pt; text-underline-offset: 1.5pt; }
-  .certs {
-    display: grid;
-    grid-template-columns: 264.5pt 1fr;
-    font-size: 9pt;
-    line-height: 12.4pt;
-  }
-  .certs li { margin-bottom: 0; }
-  .certs .em { white-space: nowrap; }
+  ul.b { list-style:disc outside; padding-left:11pt; margin-top:3pt; }
+  ul.b li { margin-bottom:1.8pt; }
+  ul.b li::marker { color:var(--ink); font-size:9pt; }
+  .tech { color:var(--mute); font-size:8.5pt; }
 
-  @media screen and (max-width: 760px) {
-    body { font-size: 14px; line-height: 1.45; }
-    .page { width: auto; min-height: 0; margin: 0; padding: 20px 16px; box-shadow: none; }
-    .contact a, .contact span, .portfolio a { overflow-wrap: anywhere; }
-    .portfolio { height: auto; min-height: 20pt; padding: 4pt 8pt; flex-wrap: wrap; }
-    .role { flex-direction: column; gap: 0; }
-    .desc a.lk { overflow-wrap: anywhere; }
-    .certs { grid-template-columns: 1fr; }
-    .certs .em { white-space: normal; }
+  .proj { border-bottom:.9pt dashed var(--dot); padding:1.8pt 0 2.2pt; }
+  .proj:first-of-type { padding-top:0; }
+  .proj:last-child { border-bottom:0; padding-bottom:0; }
+  .proj .top { display:flex; justify-content:space-between; align-items:baseline; gap:10pt; }
+  .proj .links { font-size:8.6pt; font-weight:700; white-space:nowrap; display:inline-flex; gap:5pt; }
+  .proj .links a { color:var(--blue); display:inline-flex; align-items:center; gap:3pt; }
+  .proj .yr { font-family:Inter,sans-serif; font-size:8.6pt; color:var(--mute); }
+  .proj p { margin-top:1pt; }
+
+  .sk { list-style:none; }
+  .sk li { margin-bottom:1.6pt; }
+  .sk b { color:var(--blue); }
+  .sk b.k { color:var(--ink); }
+  .skrow { display:flex; align-items:baseline; gap:6pt; margin-bottom:3pt; }
+  .skrow:last-child { margin-bottom:0; }
+  .sk-label { flex:none; width:auto; white-space:nowrap; font-weight:700; color:var(--blue); font-size:8.9pt; }
+  .chips { display:flex; flex-wrap:wrap; column-gap:3pt; row-gap:2pt; }
+  .chips span { font-weight:600; font-size:8.6pt; line-height:11pt; padding:0 4pt 1.5pt; border-bottom:1.3pt solid #c4c4c4; color:var(--ink); }
+
+  .grid2 { display:grid; grid-template-columns:1.32fr 1fr; column-gap:12pt; }
+  .cert { border-bottom:.9pt dashed var(--dot); padding:1.2pt 0 1.6pt; font-size:8.6pt; }
+  .cert b { font-size:8.7pt; }
+  .cert span { font-size:8.4pt; color:var(--mute); }
+  .grid2 .cert:nth-last-child(-n+2) { border-bottom:0; }
+
+  .langs { display:grid; grid-template-columns:repeat(3,1fr); column-gap:16pt; }
+  .lang { display:flex; justify-content:space-between; align-items:center; }
+  .lang b { font-size:9.1pt; }
+  .lang .lv { font-size:8.7pt; color:var(--mute); }
+  .dots { display:inline-flex; gap:3pt; }
+  .dots i { width:8.5pt; height:8.5pt; border-radius:50%; background:var(--blue); display:block; }
+  .dots i.o { background:#dcdcdc; }
+
+  @media screen and (max-width:760px) {
+    body { font-size:14px; line-height:1.45; }
+    .page { width:auto; min-height:0; margin:0; padding:20px 16px; box-shadow:none; }
+    .contact span { overflow-wrap:anywhere; }
+    .proj .top { flex-direction:column; gap:0; }
+    .grid2, .langs { grid-template-columns:1fr; }
   }
-  @media print {
-    html, body { background: var(--paper); }
-    .page { margin: 0; box-shadow: none; min-height: 0; }
-  }
+  @media print { html, body { background:var(--paper); } .page { margin:0; box-shadow:none; min-height:0; } }
 </style>
 </head>
 <body>
@@ -157,94 +107,81 @@
 
   <header>
     <h1>Eduardo Jacob Pontes</h1>
-    <div class="headline">Estágio em Engenharia de Software | Back-end, Dados e IA aplicada | Python · SQL · TypeScript</div>
-    <div class="contact">Rio de Janeiro, RJ · <a href="https://wa.me/5521990200770">+55 (21) 99020-0770</a> · <a href="mailto:dudujpontes@gmail.com">dudujpontes@gmail.com</a> · <a href="https://www.linkedin.com/in/eduardo-jacob-pontes-574b0b2b5">linkedin.com/in/eduardo-jacob-pontes-574b0b2b5</a></div>
-    <div class="portfolio"><span>Portfólio de projetos:&nbsp;<a href="https://eduardojacobpontes.github.io/">eduardojacobpontes.github.io</a>&nbsp;&nbsp;·&nbsp;&nbsp;GitHub:&nbsp;<a href="https://github.com/EduardoJacobPontes">github.com/EduardoJacobPontes</a></span></div>
+    <div class="headline">Estágio em Engenharia de Software | Back-end, Dados e Automação | Python · SQL</div>
+    <div class="contact">Rio de Janeiro, RJ<span class="sep">•</span><a href="https://wa.me/5521990200770">+55 (21) 99020-0770</a><span class="sep">•</span><a href="mailto:dudujpontes@gmail.com">dudujpontes@gmail.com</a><span class="sep">•</span><a href="https://github.com/EduardoJacobPontes">github.com/EduardoJacobPontes</a><br><a href="https://www.linkedin.com/in/eduardo-jacob-pontes-574b0b2b5">linkedin.com/in/eduardo-jacob-pontes-574b0b2b5</a><span class="sep">•</span>Portfólio: <a href="https://eduardojacobpontes.github.io/">eduardojacobpontes.github.io</a></div>
   </header>
 
   <section>
-    <h2>RESUMO PROFISSIONAL</h2>
-    <p>Estudante de Engenharia de Software no Ibmec (6º período, conclusão em 12/2027), no time de tecnologia da InvestSmart XP e fundador do HERA. Desenvolvo back-end, APIs REST, automações e dados em Python, SQL e TypeScript, com testes, segurança e IA aplicada (LLMs, agentes de IA); minhas automações já enviaram mais de 64 mil e-mails. Busco estágio em engenharia de software.</p>
+    <h2>Resumo</h2>
+    <p>Estudante de Engenharia de Software no Ibmec (conclusão em 12/2027) e estagiário na InvestSmart XP, onde desenvolvo sistemas em produção usados por mais de 900 pessoas: aplicações web em Python e Flask, dados em SQL e Amazon Redshift, painéis de BI, automações e IA generativa com LLMs. Entrego com testes automatizados, segurança de dados e resultado medido: 20 horas/mês de trabalho manual eliminadas e um painel 600x mais rápido. Foco em back-end, dados e IA.</p>
   </section>
 
   <section>
-    <h2>FORMAÇÃO ACADÊMICA</h2>
-    <div class="role"><span><b>Bacharelado em Engenharia de Software</b> · Ibmec</span><span class="when">01/2024 - 12/2027 (previsão)</span></div>
-  </section>
-
-  <section>
-    <h2>EXPERIÊNCIA PROFISSIONAL</h2>
-    <div class="job">
-      <div class="role"><b>Estagiário de Tecnologia e Dados</b><span class="when">04/2026 - atual</span></div>
-      <div class="org">InvestSmart XP</div>
-      <div class="desc">Escritório credenciado XP (mais de R$&nbsp;32&nbsp;bi sob custódia) · portfólio:&nbsp;<a class="lk" href="https://eduardojacobpontes.github.io/#smart-ranking">eduardojacobpontes.github.io/#smart-ranking</a></div>
-      <ul>
-        <li>Criei e mantenho o <b>Smart Ranking</b> (Python, Flask, Redshift, Bitrix24), BI diário da mesa de alocação: trocou cerca de 10 rankings semanais em print por painel ao vivo, abriu o <b>histórico de campanhas, antes indisponível</b>, e poupou <b>cerca de 20 h por mês</b>.</li>
-        <li>Reduzi o tempo de resposta do painel de <b>10 s para 15 ms</b> e o pico de memória de <b>192 MB para 66 MB</b>, com cache pré-calculado.</li>
-        <li>Protegi os dados sigilosos do painel com criptografia <b>Fernet</b> (AES-128 com HMAC).</li>
-        <li>Garanti a qualidade com <b>99 testes automatizados</b> (pytest) e deploy automático no Render a cada push.</li>
-        <li>Criei um <b>robô de IA no WhatsApp</b> (Python, Flask, Claude API) que entrega a reunião de cada equipe pronta em PowerPoint: indicadores calculados no Data Warehouse e 1 slide de foco por integrante (protótipo em testes).</li>
-        <li>Automatizei e-mails personalizados via <b>Microsoft Graph API</b> (Python, pandas), com modo de teste, retentativa e log: relatórios para <b>mais de 900 assessores</b> por rodada e <b>mais de 64 mil e-mails</b> enviados desde 04/2026.</li>
-        <li>Automatizei estudos para a diretoria no Amazon Redshift (SQL, ETL, python-pptx), como ROA, evolução de PL, custódia, captação, risco de churn e funil de retenção; criei dashboards em Power BI e padronizei a documentação das cargas do Data&nbsp;Warehouse.</li>
-      </ul>
-    </div>
-    <div class="job">
-      <div class="role"><b>Fundador e CEO</b><span class="when">10/2026 - atual</span></div>
-      <div class="org">HERA (projeto próprio)</div>
-      <div class="desc">Sistema de captação de pacientes para profissionais de saúde, em pré-lançamento · <a class="lk" href="https://eduardojacobpontes.github.io/#hera">eduardojacobpontes.github.io/#hera</a></div>
-      <ul>
-        <li>Concebi e desenvolvi o produto: conteúdo de Instagram com estratégia que leva o paciente ao WhatsApp do profissional.</li>
-        <li>Arquitetura de custo fixo zero em <b>TypeScript</b> (Cloudflare Workers, D1), registrada em ADR, com SQL parametrizado, CSP e LGPD.</li>
-        <li><b>Guardrail ético em Node.js:</b> 18 regras ligadas às normas de 7 conselhos de saúde barram textos irregulares, sem IA decidindo.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2>PROJETOS ACADÊMICOS</h2>
-    <ul>
-      <li><b>API de Biblioteca</b> <span class="date">(1º sem. 2026)</span>: Spring Boot em camadas, com DTO, Mapper, validação por Strategy e Swagger. <a class="lk" href="https://github.com/EduardoJacobPontes/ap2-prog">GitHub</a></li>
-      <li><b>App Android de Biblioteca</b> <span class="date">(1º sem. 2026)</span>: API REST em FastAPI e Swagger, consumida por app Android em Kotlin. <a class="lk" href="https://github.com/EduardoJacobPontes/ap2-dev-mobile-biblioteca">GitHub</a></li>
-      <li><b>API REST de Alunos</b> <span class="date">(1º sem. 2026)</span>: CRUD em Java 17 e Spring Boot com OpenAPI e MySQL, em camadas. <a class="lk" href="https://github.com/EduardoJacobPontes/api-rest-crud">GitHub</a></li>
-      <li><b>Gestão de Elenco</b> <span class="date">(2024-2025)</span>: SPA em JavaScript com API REST e senha por hash SHA-256. <a class="lk" href="https://eduardojacobpontes.github.io/PROJETO-DEV-WEB/">Site no ar</a> · <a class="lk" href="https://github.com/EduardoJacobPontes/PROJETO-DEV-WEB">GitHub</a></li>
-      <li><b>Detector de Capacetes</b> <span class="date">(2º sem. 2025)</span>: visão computacional e deep learning em Python para detectar o uso de EPI em imagens.</li>
-      <li><b>Travel Planner AI</b> <span class="date">(2º sem. 2025)</span>: planejador de viagens com LLMs; pitch apresentado a investidores no Ibmec.</li>
+    <h2>Experiência Profissional</h2>
+    <div class="entry-title">Estagiário de Engenharia de Software</div>
+    <div class="orgrow"><span class="org">InvestSmart XP</span><span class="meta">04/2026 – atual | Rio de Janeiro, RJ</span></div>
+    <div class="ctx">Escritório credenciado da XP Investimentos, com mais de R$ 32 bi sob custódia. Time de Performance e Tecnologia.</div>
+    <ul class="b">
+      <li>Desenvolvi o <b>Smart Ranking</b> (Python, Flask, Amazon Redshift, Bitrix24), portal web que substituiu cerca de 10 rankings semanais em print por painéis ao vivo com histórico e eliminou <b>cerca de 20 horas por mês</b> de trabalho manual.</li>
+      <li>Otimizei o Smart Ranking: reduzi o tempo de resposta de <b>10 s para 15 ms</b> e a memória de <b>192 MB para 66 MB</b> com cache pré-calculado, protegi dados com criptografia Fernet e garanti qualidade com <b>99 testes automatizados</b> e deploy contínuo.</li>
+      <li>Construí o BI da mesa de alocação e da Mesa Premium (Python, SQL, pandas): migrei planilhas locais para banco de dados, com atualização automática e histórico diário, e criei <b>8 indicadores inéditos</b> sobre <b>mais de 5 mil demandas</b>, contribuindo para o ganho de produtividade do setor no 4º trimestre de 2026.</li>
+      <li>Automatizei relatórios personalizados por e-mail via Microsoft Graph API (Python, pandas) para <b>mais de 900 assessores</b> por rodada e 107 líderes de 3 diretorias por semana, com <b>mais de 64 mil e-mails</b> enviados desde 04/2026.</li>
+      <li>Prototipei um robô de IA no WhatsApp (Claude API, Flask, python-pptx) que entrega ao gestor a reunião da equipe pronta em PowerPoint, com 1 slide de foco por integrante e números calculados no Data Warehouse, não pela IA.</li>
+      <li>Automatizei <b>6 estudos para a diretoria</b> (SQL, ETL, Power BI), como ROA, PL, custódia, captação e risco de churn, e documentei as cargas do Data Warehouse.</li>
     </ul>
   </section>
 
   <section>
-    <h2>HABILIDADES TÉCNICAS</h2>
-    <ul>
-      <li><b>Linguagens:</b> Python, SQL, TypeScript, JavaScript, Java, Kotlin, C++, HTML, CSS</li>
-      <li><b>Front-end &amp; Mobile:</b> React (<a class="lk" href="https://github.com/EduardoJacobPontes/REACT-BASE-PROJECT">GitHub</a>), React Native, Android (Kotlin)</li>
-      <li><b>Dados &amp; BI:</b> AWS (Amazon Redshift), PostgreSQL, MySQL, SQLite, Cloudflare D1, pandas, ETL, Data Warehouse, Power BI (DAX)</li>
-      <li><b>Back-end &amp; Cloud:</b> Flask, FastAPI, Spring Boot, Node.js, Cloudflare Workers, APIs REST (OpenAPI, Swagger), Microsoft Graph API</li>
-      <li><b>Inteligência Artificial:</b> IA generativa, LLMs (Claude API), agentes de IA, machine learning, deep learning, visão computacional</li>
-      <li><b>Práticas:</b> Git/GitHub, testes automatizados (pytest), Clean Code, SOLID, ADR, Scrum, criptografia (Fernet), LGPD, segurança web</li>
+    <h2>Formação Acadêmica</h2>
+    <div class="entry-title">Bacharelado em Engenharia de Software</div>
+    <div class="orgrow"><span class="org">Ibmec</span><span class="meta">01/2024 – 12/2027 (previsão) | Rio de Janeiro, RJ</span></div>
+  </section>
+
+  <section>
+    <h2>Projetos</h2>
+    <div class="proj">
+      <div class="top"><span class="entry-title">SmartNet Analyzer <span class="yr">(2026)</span></span><span class="links"><a href="https://eduardojacobpontes.github.io/SmartNet-Analyzer/">Demo</a> · <a href="https://github.com/EduardoJacobPontes/SmartNet-Analyzer">GitHub</a></span></div>
+      <p>Rotas e resiliência da malha viária de uma cidade com Dijkstra, Kruskal, BFS e DFS em JavaScript, validados por testes.</p>
+    </div>
+    <div class="proj">
+      <div class="top"><span class="entry-title">Sistema de Biblioteca <span class="yr">(2026)</span></span><span class="links"><a href="https://github.com/EduardoJacobPontes/API-LIBRARY-LOANS-SPRING-BOOT">GitHub</a></span></div>
+      <p>API REST em Java 17/Spring Boot (DTO, Swagger/OpenAPI, MySQL) e FastAPI, consumida por app Android em Kotlin.</p>
+    </div>
+    <div class="proj">
+      <div class="top"><span class="entry-title">Gestão de Elenco <span class="yr">(2024–2025)</span></span><span class="links"><a href="https://eduardojacobpontes.github.io/PROJETO-DEV-WEB/">Site no ar</a> · <a href="https://github.com/EduardoJacobPontes/PROJETO-DEV-WEB">GitHub</a></span></div>
+      <p>SPA em JavaScript com API REST e senhas protegidas por hash SHA-256.</p>
+    </div>
+    <div class="proj"><span class="entry-title">Detector de Capacetes <span class="yr">(2025)</span></span> · visão computacional e deep learning em Python para detectar o uso de EPI em imagens.</div>
+    <div class="proj"><span class="entry-title">Travel Planner AI <span class="yr">(2025)</span></span> · planejador de viagens com LLMs; pitch apresentado a investidores no Ibmec.</div>
+  </section>
+
+  <section>
+    <h2>Habilidades Técnicas</h2>
+    <ul class="sk">
+      <li><b>Linguagens e front-end:</b> Python, SQL, TypeScript, JavaScript, Java, Kotlin, C++, HTML, CSS, React, React Native, Android</li>
+      <li><b>Back-end e APIs:</b> Flask, FastAPI, Spring Boot, Node.js, APIs REST, Swagger/OpenAPI, Microsoft Graph API</li>
+      <li><b>Dados e BI:</b> Amazon Redshift (AWS), PostgreSQL, MySQL, SQLite, pandas, ETL, Data Warehouse, Power BI (DAX), Excel</li>
+      <li><b>IA:</b> IA generativa, LLMs (Claude API), agentes de IA, machine learning, deep learning, visão computacional</li>
+      <li><b>Práticas:</b> Git/GitHub, testes automatizados (pytest), Clean Code, SOLID, Scrum (metodologias ágeis), criptografia, LGPD</li>
     </ul>
   </section>
 
   <section>
-    <h2>IDIOMAS</h2>
-    <p>Português (nativo) · Inglês (avançado)</p>
+    <h2>Certificações</h2>
+    <ul class="sk">
+      <li><b class="k">Cisco Networking Academy:</b> Networking Basics (10/2025), Networking Devices and Initial Configuration (11/2025), Exploring Networking with Cisco Packet Tracer (09/2025), Getting Started with Cisco Packet Tracer (11/2025)</li>
+      <li><b class="k">Oracle Academy:</b> Java Foundations (06/2025)</li>
+      <li><b class="k">Fundação Bradesco:</b> Análise de Dados com Power BI (11/2025), Modelagem de Dados (04/2025)</li>
+      <li><b class="k">Ibmec:</b> Desenvolvimento Web, Desenvolvimento Front-End e Desenvolvimento Back-End, nível intermediário (2024–2025)</li>
+      <li><b class="k">CCAA:</b> Inglês Avançado, curso completo de 11 níveis (08/2022)</li>
+      <li><b class="k">Global AI Community:</b> Global AI Bootcamp 2024 (04/2024)</li>
+    </ul>
+
   </section>
 
   <section>
-    <h2>CERTIFICAÇÕES</h2>
-    <div class="certs">
-      <ul>
-        <li><b>Java Foundations</b> <span class="em">|&nbsp;Oracle&nbsp;·&nbsp;06/2025</span></li>
-        <li><b>Análise de Dados com Power BI</b> <span class="em">|&nbsp;Fundação Bradesco&nbsp;·&nbsp;11/2025</span></li>
-        <li><b>Modelagem de Dados</b> <span class="em">|&nbsp;Fundação Bradesco&nbsp;·&nbsp;04/2025</span></li>
-        <li><b>Global AI Bootcamp 2024</b> <span class="em">|&nbsp;Global AI Community&nbsp;·&nbsp;04/2024</span></li>
-      </ul>
-      <ul>
-        <li><b>Networking Devices and Initial Configuration</b> <span class="em">|&nbsp;Cisco&nbsp;·&nbsp;11/2025</span></li>
-        <li><b>Networking Basics</b> <span class="em">|&nbsp;Cisco&nbsp;·&nbsp;10/2025</span></li>
-        <li><b>Desenvolvimento Web, Front-End e Back-End</b> <span class="em">|&nbsp;Ibmec&nbsp;·&nbsp;2024-2025</span></li>
-        <li><b>Inglês Avançado</b> <span class="em">|&nbsp;CCAA&nbsp;·&nbsp;08/2022</span></li>
-      </ul>
-    </div>
+    <h2>Idiomas</h2>
+    <p><b>Português</b> (nativo) · <b>Inglês</b> (avançado)</p>
   </section>
 
 </main>
