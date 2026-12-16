@@ -124,8 +124,8 @@
     <div class="ctx">Assessoria de investimentos credenciada à XP, com mais de R$ 32 bilhões sob custódia. Time de Performance e Tecnologia.</div>
     <ul class="b">
       <li>Idealizei e desenvolvi o <b>Smart Ranking</b> (Python, Flask, Redshift, Power BI, Bitrix24), usado todo dia pela mesa de alocação: trocou cerca de 10 rankings semanais feitos à mão por painéis ao vivo e cortou <b>cerca de 20 h/mês</b> de trabalho manual.</li>
-      <li>Separei cálculo e publicação (cache cifrado com Fernet; o servidor só serve): resposta do servidor no painel da diretoria de <b>10 s para 15 ms</b>, pico de memória de <b>192 MB para 66 MB</b>, <b>mais de 100 testes</b> (pytest) e deploy automático.</li>
-      <li>Criei uma <b>API REST de leitura</b> para outras aplicações consumirem os rankings, com token por consumidor, escopo de acesso, troca de token sem queda e limite de requisições.</li>
+      <li>Separei o pipeline de cálculo da publicação (cache cifrado com Fernet; o servidor só serve): resposta do servidor no painel da diretoria de <b>10 s para 15 ms</b>, pico de memória de <b>192 MB para 66 MB</b>, <b>mais de 100 testes</b> (pytest) e deploy automático.</li>
+      <li>Criei uma <b>API REST de leitura</b> para outras aplicações consumirem os rankings, com autenticação por token para cada consumidor, escopo de acesso, troca de token sem queda e limite de requisições.</li>
       <li>Construí o BI da mesa de alocação e da Mesa Premium (Python, SQL, pandas): levei planilhas para banco com histórico diário e <b>8 indicadores</b> (conversão, receita prevista x realizada, SLA) sobre <b>mais de 5 mil demandas</b>.</li>
       <li>Criei um motor de e-mails (Python, Graph API, OAuth2) com modo de teste, retentativa e log, que envia a cada pessoa o próprio relatório: <b>mais de 900 assessores</b> por envio, 107 líderes por semana e <b>mais de 64 mil e-mails</b>.</li>
       <li>Automatizei <b>6 estudos para a liderança</b> em PowerPoint (SQL, Redshift, ETL, python-pptx) e recalculei pelo banco um indicador que vinha do Power BI: em seis meses, bateu com o BI com <b>diferença média de 0,9%</b>.</li>
@@ -162,8 +162,8 @@
     <ul class="sk">
       <li><b>Linguagens e front-end:</b> Python, SQL, TypeScript, JavaScript, Java, Kotlin, C++, HTML, CSS, React, React Native, Android</li>
       <li><b>Back-end e APIs:</b> Flask, FastAPI, Spring Boot (JPA), Node.js, APIs REST, Swagger/OpenAPI, Microsoft Graph API, OAuth2</li>
-      <li><b>Dados e BI:</b> Amazon Redshift, PostgreSQL, MySQL, SQLAlchemy, pandas, ETL, Data Warehouse, Power BI (DAX), Excel</li>
-      <li><b>IA:</b> LLMs (Claude API), IA generativa, visão computacional e deep learning (YOLOv8)</li>
+      <li><b>Dados e BI:</b> Amazon Redshift (AWS), PostgreSQL, MySQL, SQLAlchemy, pandas, ETL, Data Warehouse, Power BI (DAX), Excel</li>
+      <li><b>IA:</b> LLMs (Claude API), IA generativa, machine learning, visão computacional e deep learning (YOLOv8)</li>
       <li><b>Práticas:</b> Git/GitHub, pytest, deploy automático, criptografia (Fernet), POO, SOLID, estruturas de dados, Scrum, LGPD</li>
     </ul>
   </section>
