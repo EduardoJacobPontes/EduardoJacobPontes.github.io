@@ -34,7 +34,6 @@
   "image": "https://eduardojacobpontes.github.io/img/eduardo.jpg",
   "jobTitle": "Desenvolvedor de software, dados e IA aplicada",
   "worksFor": {"@type": "Organization", "name": "InvestSmart XP"},
-  "founder": {"@type": "Organization", "name": "HERA"},
   "address": {"@type": "PostalAddress", "addressLocality": "Rio de Janeiro", "addressRegion": "RJ", "addressCountry": "BR"},
   "email": "mailto:dudujpontes@gmail.com",
   "knowsAbout": ["Engenharia de Software", "Python", "SQL", "Amazon Redshift", "Automação", "IA aplicada", "Segurança de software"],
@@ -434,13 +433,7 @@ details.det{border-top:1px dashed var(--line2);padding-top:12px}
 .no-js-hide{display:none}
 .js .no-js-hide{display:inline-flex}
 
-/* ---- HERA: bloco escuro dentro da faixa clara -------------------------------- */
-.hera-bloco{border-radius:24px;padding:48px;box-shadow:0 40px 90px -50px rgba(0,0,0,.6)}
-.hera-top{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end;margin-bottom:44px}
-.hera-top>*,.colunas>*,.traj-grid>*{min-width:0}
-.hera-logo{width:clamp(200px,22vw,280px);height:auto;margin-bottom:22px}
-.h-hera{font-family:var(--disp);font-weight:700;font-size:clamp(30px,3.6vw,48px);letter-spacing:-.03em;line-height:1.05;margin-top:12px}
-.hera-top .lead{max-width:none;margin:0;font-size:17px}
+.colunas>*,.traj-grid>*{min-width:0}
 .colunas{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
 .col{border:1px solid var(--line);border-radius:var(--raio);padding:30px 30px 26px;background:var(--card)}
 .col h4{font-family:var(--disp);font-size:22px;font-weight:700;letter-spacing:-.02em;line-height:1.2;display:flex;align-items:center;gap:12px;margin-bottom:18px}
@@ -453,13 +446,6 @@ details.det{border-top:1px dashed var(--line2);padding-top:12px}
 .colunas .col{display:flex;flex-direction:column}
 .colunas .col>ul{margin-bottom:18px}
 .col details.det{margin-top:auto}
-/* galeria: a pagina inicial grande, as outras tres empilhadas ao lado */
-.hera-gal{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:repeat(3,1fr);gap:12px;margin-bottom:22px}
-.hera-gal .shot{border:1px solid var(--line2);border-radius:14px;aspect-ratio:auto;min-height:0}
-.hera-gal .shot.grande{grid-row:1/4;aspect-ratio:16/10}
-.hera-gal .shot:not(.grande) img{position:absolute;inset:0}
-.hera-pe{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;margin-top:18px}
-.hera-pe p{font-family:var(--mono);font-size:12px;color:var(--ink3);max-width:760px}
 
 /* ---- academicos: 3 destaques + grade compacta -------------------------------- */
 .acad-dest{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -659,7 +645,6 @@ footer a:hover{color:#fff}
   .hero-grid{grid-template-columns:1fr;gap:40px}
   .term{max-width:640px}
   .traj-grid{grid-template-columns:1fr;gap:56px}
-  .hera-top{grid-template-columns:1fr;gap:24px}
   .cert-mais .cert-lista{grid-template-columns:1fr 1fr}
   .acad-grade{grid-template-columns:1fr 1fr}
   /* sobre: o indice vira uma barra fixa logo abaixo da nav */
@@ -685,9 +670,6 @@ footer a:hover{color:#fff}
   .acad-dest{grid-template-columns:1fr}
   .acad-dest .card{display:grid;grid-template-columns:1fr 1fr}
   .acad-dest .shot{border-bottom:0;border-right:1px solid var(--line);aspect-ratio:auto;min-height:100%}
-  .hera-gal{grid-template-columns:1fr 1fr 1fr;grid-template-rows:auto}
-  .hera-gal .shot{aspect-ratio:16/10}
-  .hera-gal .shot.grande{grid-row:auto;grid-column:1/-1}
 }
 @media(max-width:760px){
   .wrap{padding:0 16px}
@@ -738,7 +720,6 @@ footer a:hover{color:#fff}
   .pv .v small{display:block;margin-top:4px}
   .pv p{font-size:13.5px}
   .res b{font-size:17px}
-  .hera-bloco{margin:0 -16px;padding:32px 16px 28px;border-radius:0}
   .col{padding:22px 16px}
   .caps{grid-template-columns:1fr 1fr;gap:12px}
   .cp{padding:20px 18px 18px}
@@ -758,7 +739,6 @@ footer a:hover{color:#fff}
   .lb-ant,.lb-prox{top:auto;bottom:14px;margin:0}
   .lb-ant{left:calc(50% - 60px)}.lb-prox{right:calc(50% - 60px)}
   footer .wrap{justify-content:center;text-align:center}
-  .hera-gal{gap:8px}
   .js .abas-barra{margin-bottom:32px;padding:8px 0}
   .abas{width:100%}
   .aba-prox{display:none}
@@ -945,9 +925,9 @@ footer a:hover{color:#fff}
       <div class="bloco" id="quem-sou">
         <p class="bl-rot rv"><b>01</b> / identidade</p>
         <h3 class="bl-h rv">Construo software com dados e IA.<br><span>E coloco em produção.</span></h3>
-        <p class="bio rv">Sou o Eduardo, do Rio de Janeiro, e curso <strong>Engenharia de Software no Ibmec</strong> (jan/2024 – dez/2027, 6º período). Integro o <strong>time de tecnologia da InvestSmart XP</strong>, onde mantenho sistemas em produção, e <strong>fundei o HERA</strong>, produto próprio para profissionais de saúde. Quero crescer em engenharia de software, dados e IA aplicada, em times que tratam tecnologia como produto.</p>
+        <p class="bio rv">Sou o Eduardo, do Rio de Janeiro, e curso <strong>Engenharia de Software no Ibmec</strong> (jan/2024 – dez/2027, 6º período). Integro o <strong>time de tecnologia da InvestSmart XP</strong>, onde mantenho sistemas em produção. Quero crescer em engenharia de software, dados e IA aplicada, em times que tratam tecnologia como produto.</p>
         <ul class="chips rv" aria-label="Tecnologias">
-          <li>Python</li><li>SQL</li><li>TypeScript</li><li>React</li><li>React Native</li><li>Node.js</li><li>Flask</li><li>FastAPI</li><li>PostgreSQL</li><li>Amazon Redshift</li><li>Power BI</li><li>Cloudflare Workers</li><li>Claude API</li><li>C++</li><li>Git</li>
+          <li>Python</li><li>SQL</li><li>React</li><li>React Native</li><li>Node.js</li><li>Flask</li><li>FastAPI</li><li>PostgreSQL</li><li>Amazon Redshift</li><li>Power BI</li><li>Claude API</li><li>C++</li><li>Git</li>
         </ul>
         <p class="tambem rv">React na prática, em repositórios públicos: <a href="https://github.com/EduardoJacobPontes/REACT-BASE-PROJECT" target="_blank" rel="noopener">REACT&#8209;BASE&#8209;PROJECT <svg class="i" aria-hidden="true"><use href="#i-seta-ext"/></svg></a> e <a href="https://github.com/EduardoJacobPontes/PROJETO-FRONT-END" target="_blank" rel="noopener">PROJETO&#8209;FRONT&#8209;END <svg class="i" aria-hidden="true"><use href="#i-seta-ext"/></svg></a></p>
       </div>
@@ -960,8 +940,8 @@ footer a:hover{color:#fff}
           <div class="cp rv"><span class="ic"><svg class="i"><use href="#i-banco"/></svg></span><h4>Dados e BI</h4><p>SQL no Amazon Redshift, ETL e Power BI (DAX), para que diretoria e operação olhem o mesmo número.</p><span class="ex">ex.: Smart Ranking · Fábrica de estudos</span></div>
           <div class="cp rv"><span class="ic"><svg class="i"><use href="#i-nuvem"/></svg></span><h4>Sistemas web internos</h4><p>Portal em Flask com rankings, painéis e áreas restritas por público, do Investor à Diretoria.</p><span class="ex">ex.: Smart Ranking</span></div>
           <div class="cp rv"><span class="ic"><svg class="i"><use href="#i-mail"/></svg></span><h4>Automação de comunicação</h4><p>Cada pessoa recebe o próprio recorte por e&#8209;mail, e o WhatsApp avisa quando a rodada fecha.</p><span class="ex">ex.: Motor de comunicação · Compliance</span></div>
-          <div class="cp rv"><span class="ic"><svg class="i"><use href="#i-robo"/></svg></span><h4>IA aplicada</h4><p>Agentes de IA e IA generativa com a Claude API, ligados aos dados reais da operação.</p><span class="ex">ex.: Robô no WhatsApp · HERA</span></div>
-          <div class="cp rv"><span class="ic"><svg class="i"><use href="#i-alvo"/></svg></span><h4>Produto do zero</h4><p>Público, oferta, marca e o software que sustenta tudo, num produto próprio.</p><span class="ex">ex.: HERA</span></div>
+          <div class="cp rv"><span class="ic"><svg class="i"><use href="#i-robo"/></svg></span><h4>IA aplicada</h4><p>Agentes de IA e IA generativa com a Claude API, ligados aos dados reais da operação.</p><span class="ex">ex.: Robô no WhatsApp</span></div>
+          <div class="cp rv"><span class="ic"><svg class="i"><use href="#i-camadas"/></svg></span><h4>APIs e back&#8209;end</h4><p>APIs REST com token por consumidor, escopo de acesso e limite de requisições, em Flask, FastAPI e Spring Boot.</p><span class="ex">ex.: Smart Ranking · App de Biblioteca</span></div>
           <div class="cp rv"><span class="ic"><svg class="i"><use href="#i-ok"/></svg></span><h4>Qualidade de dados</h4><p>Validação antes da carga: nulos, datas, moeda e o total do arquivo conferido contra o banco.</p><span class="ex">ex.: Foolproof</span></div>
         </div>
         <p class="dica-desl" aria-hidden="true">deslize para o lado · 6 capacidades</p>
@@ -974,8 +954,8 @@ footer a:hover{color:#fff}
         <ul class="dif">
           <li class="rv"><span class="ok"><svg class="i"><use href="#i-ok"/></svg></span><div><b>Coloco em produção e mantenho.</b><span class="prova">o Smart Ranking é usado todo dia pela mesa de alocação</span></div></li>
           <li class="rv"><span class="ok"><svg class="i"><use href="#i-ok"/></svg></span><div><b>Meço antes e depois.</b><span class="prova">pico de memória de 192&nbsp;MB para 66&nbsp;MB, com o pandas carregado só quando é usado</span></div></li>
-          <li class="rv"><span class="ok"><svg class="i"><use href="#i-ok"/></svg></span><div><b>Penso como dono.</b><span class="prova">fundei o HERA e, como CEO, decidi posicionamento, preço e arquitetura</span></div></li>
-          <li class="rv"><span class="ok"><svg class="i"><use href="#i-ok"/></svg></span><div><b>Decisão escrita, não de memória.</b><span class="prova">ADR no HERA, documentação viva e regras explícitas nos sistemas que mantenho</span></div></li>
+          <li class="rv"><span class="ok"><svg class="i"><use href="#i-ok"/></svg></span><div><b>Penso como dono.</b><span class="prova">idealizei o Smart Ranking a partir de uma dor da operação: cerca de 10 rankings por semana feitos à mão</span></div></li>
+          <li class="rv"><span class="ok"><svg class="i"><use href="#i-ok"/></svg></span><div><b>Decisão escrita, não de memória.</b><span class="prova">documentação viva e regras explícitas nos sistemas que mantenho</span></div></li>
         </ul>
       </div>
     </div>
@@ -987,10 +967,10 @@ footer a:hover{color:#fff}
   <div class="sep" aria-hidden="true"><span><svg class="i"><use href="#i-star"/></svg></span></div>
   <div class="wrap">
     <div class="provas rv">
-      <div class="pv"><div class="v">1<span class="un">produto<span class="so-pc"> próprio</span></span></div><p><span class="so-mob">próprio, </span>o HERA, em que sou fundador e CEO: captação de pacientes para a saúde.</p><a class="lk" href="#hera">ver HERA <svg class="i"><use href="#i-seta-b"/></svg></a></div>
       <div class="pv"><div class="v">6<span class="un">projetos</span></div><p>no time de tecnologia da InvestSmart XP, cada um nascido de uma dor da operação.</p><a class="lk" href="#investsmart">ver projetos <svg class="i"><use href="#i-seta-b"/></svg></a></div>
       <div class="pv"><div class="v">13<span class="un">projetos</span></div><p>acadêmicos em Engenharia de Software no Ibmec, do mobile à visão computacional.</p><a class="lk" href="#academicos">ver acadêmicos <svg class="i"><use href="#i-seta-b"/></svg></a></div>
       <div class="pv"><div class="v">14<span class="un">certificados</span></div><p>e participações, de Java e redes a dados e IA.</p><a class="lk" href="#certificados">ver certificados <svg class="i"><use href="#i-seta-b"/></svg></a></div>
+      <div class="pv"><div class="v">4%<span class="un">top global</span></div><p>no ranking do beecrowd, com 91 problemas resolvidos em Python e C++.</p><a class="lk" href="https://judge.beecrowd.com/pt/profile/997033" target="_blank" rel="noopener">ver perfil <svg class="i"><use href="#i-seta-ext"/></svg></a></div>
     </div>
   </div>
 </section>
@@ -998,8 +978,8 @@ footer a:hover{color:#fff}
 <!-- LETREIRO (faixa escura e fina): a stack, entre os numeros e os projetos ----------------- -->
 <div class="faixa-let dark" aria-hidden="true">
   <div class="letreiro"><div class="trilho">
-    <span>Python</span><span>SQL</span><span>Amazon Redshift</span><span>Flask</span><span>FastAPI</span><span>TypeScript</span><span>React</span><span>React Native</span><span>Node.js</span><span>Cloudflare Workers</span><span>Power BI</span><span>Microsoft Graph</span><span>Claude API</span><span>pandas</span><span>pytest</span><span>PostgreSQL</span><span>Java</span><span>Spring Boot</span><span>Kotlin</span><span>C++</span><span>Git</span>
-    <span>Python</span><span>SQL</span><span>Amazon Redshift</span><span>Flask</span><span>FastAPI</span><span>TypeScript</span><span>React</span><span>React Native</span><span>Node.js</span><span>Cloudflare Workers</span><span>Power BI</span><span>Microsoft Graph</span><span>Claude API</span><span>pandas</span><span>pytest</span><span>PostgreSQL</span><span>Java</span><span>Spring Boot</span><span>Kotlin</span><span>C++</span><span>Git</span>
+    <span>Python</span><span>SQL</span><span>Amazon Redshift</span><span>Flask</span><span>FastAPI</span><span>React</span><span>React Native</span><span>Node.js</span><span>Power BI</span><span>Microsoft Graph</span><span>Claude API</span><span>pandas</span><span>pytest</span><span>PostgreSQL</span><span>Java</span><span>Spring Boot</span><span>Kotlin</span><span>C++</span><span>Git</span>
+    <span>Python</span><span>SQL</span><span>Amazon Redshift</span><span>Flask</span><span>FastAPI</span><span>React</span><span>React Native</span><span>Node.js</span><span>Power BI</span><span>Microsoft Graph</span><span>Claude API</span><span>pandas</span><span>pytest</span><span>PostgreSQL</span><span>Java</span><span>Spring Boot</span><span>Kotlin</span><span>C++</span><span>Git</span>
   </div></div>
 </div>
 
@@ -1007,16 +987,15 @@ footer a:hover{color:#fff}
 <section id="projetos" class="light">
   <!-- sem separador aqui: a propria faixa do letreiro ja faz a transicao -->
   <div class="wrap">
-  <div class="sec-h sec-disp rv"><div><p class="rot">portfólio</p><h2>Projetos.</h2><p class="sub-h">Separados por onde nasceram, em 3 abas.</p><p class="dica-abas"><svg class="i" aria-hidden="true"><use href="#i-seta-b"/></svg>Clique nas abas para ver também o HERA e os Acadêmicos.</p></div></div>
+  <div class="sec-h sec-disp rv"><div><p class="rot">portfólio</p><h2>Projetos.</h2><p class="sub-h">Separados por onde nasceram, em 2 abas.</p><p class="dica-abas"><svg class="i" aria-hidden="true"><use href="#i-seta-b"/></svg>Clique na aba ao lado para ver também os Acadêmicos.</p></div></div>
   </div>
 
   <div class="abas-barra"><div class="wrap abas-linha">
     <div class="abas" role="tablist" aria-label="Grupos de projetos">
       <button class="aba" role="tab" id="tab-investsmart" aria-controls="investsmart" aria-selected="true"><span class="a-ic" aria-hidden="true"><svg class="i"><use href="#i-maleta"/></svg></span><span class="a-tx"><span>InvestSmart<span class="so-pc"> XP</span></span><span class="ct">6 projetos</span></span></button>
-      <button class="aba nao-vista" role="tab" id="tab-hera" aria-controls="hera" aria-selected="false" tabindex="-1"><span class="a-ic" aria-hidden="true"><svg class="i"><use href="#i-alvo"/></svg></span><span class="a-tx"><span>HERA</span><span class="ct">1 produto<span class="so-pc"> · CEO</span></span></span></button>
       <button class="aba nao-vista" role="tab" id="tab-academicos" aria-controls="academicos" aria-selected="false" tabindex="-1"><span class="a-ic" aria-hidden="true"><svg class="i"><use href="#i-capelo"/></svg></span><span class="a-tx"><span>Acadêmicos</span><span class="ct">13 projetos</span></span></button>
     </div>
-    <button class="aba-prox" type="button" id="aba-prox"><span class="pos" id="aba-pos">1 de 3</span><span id="aba-prox-t">Próximo: HERA</span><svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></button>
+    <button class="aba-prox" type="button" id="aba-prox"><span class="pos" id="aba-pos">1 de 2</span><span id="aba-prox-t">Próximo: Acadêmicos</span><svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></button>
   </div></div>
 
   <div class="wrap">
@@ -1161,76 +1140,10 @@ footer a:hover{color:#fff}
       </article>
     </div>
     <div class="mais"><button class="btn btn-g no-js-hide" data-abre="inv" aria-expanded="false">Ver mais 2 projetos <svg class="i"><use href="#i-seta-b"/></svg></button></div>
-    <div class="prox-aba no-js-hide"><button class="btn btn-p" type="button" data-vai="1">Próximo: HERA (CEO) <svg class="i"><use href="#i-seta"/></svg></button></div>
+    <div class="prox-aba no-js-hide"><button class="btn btn-p" type="button" data-vai="1">Próximo: Acadêmicos <svg class="i"><use href="#i-seta"/></svg></button></div>
   </div>
 
-  <!-- ABA 2 · HERA (bloco escuro embutido) -->
-  <div class="painel" id="hera" role="tabpanel" aria-labelledby="tab-hera">
-    <div class="hera-bloco dark">
-      <div class="hera-top">
-        <div class="rv">
-          <img class="hera-logo" src="img/projetos/hera-logo.png" alt="HERA" width="520" height="137" loading="lazy">
-          <p class="rot">fundador e CEO</p>
-          <h3 class="h-hera">Fundei o HERA.<br>E o construí como engenheiro.</h3>
-          <p style="margin-top:20px"><span class="status teste"><i></i><span class="so-pc">fundador e CEO · out/2026 – atual · </span><span class="so-mob">CEO · desde out/2026 · </span><span class="nw">pré-lançamento</span></span></p>
-        </div>
-        <p class="lead rv">O HERA é um sistema de captação de pacientes para profissionais de saúde: produz o conteúdo do Instagram com estratégia e leva quem se interessa direto ao WhatsApp do profissional. O software é meu, em TypeScript na Cloudflare, e nenhum post vai ao ar sem checagem ética automática, curadoria humana e aprovação do cliente.</p>
-      </div>
-
-      <div class="hera-gal rv">
-        <a class="shot grande" href="img/projetos/hera-landing.jpg" data-lb="hera" data-cap="HERA · página inicial. Os números do celular são exemplos ilustrativos, não resultados."><img src="img/projetos/hera-landing.jpg" alt="Página inicial do HERA: Seja visto por quem precisa de você" width="2400" height="1500" loading="lazy"><span class="zoom"><svg class="i"><use href="#i-lupa"/></svg></span></a>
-        <a class="shot" href="img/projetos/hera-mapeamento.jpg" data-lb="hera" data-cap="HERA · mapeamento: nenhum post é aleatório"><img src="img/projetos/hera-mapeamento.jpg" alt="Seção de mapeamento do HERA com o calendário de conteúdo" width="2400" height="1900" loading="lazy"><span class="zoom"><svg class="i"><use href="#i-lupa"/></svg></span></a>
-        <a class="shot" href="img/projetos/hera-radar.jpg" data-lb="hera" data-cap="HERA · radar de tendências com os 5 portões"><img style="object-position:left center" src="img/projetos/hera-radar.jpg" alt="Radar de tendências do HERA com os cinco portões de validação" width="2400" height="1167" loading="lazy"><span class="zoom"><svg class="i"><use href="#i-lupa"/></svg></span></a>
-        <a class="shot" href="img/projetos/hera-painel.jpg" data-lb="hera" data-cap="HERA · painel do profissional. O painel é um exemplo ilustrativo, não resultado."><img src="img/projetos/hera-painel.jpg" alt="Painel do profissional no HERA com calendário e relatório do mês (exemplo ilustrativo)" width="2400" height="1667" loading="lazy"><span class="zoom"><svg class="i"><use href="#i-lupa"/></svg></span></a>
-      </div>
-
-      <div class="colunas">
-        <div class="col rv">
-          <h4><span class="ic"><svg class="i"><use href="#i-alvo"/></svg></span>Como CEO, eu decidi</h4>
-          <ul>
-            <li>Posicionar como <strong>sistema de captação</strong>, não como “agência que posta”.</li>
-            <li>Fazer <strong>ética comercial no produto</strong>: nada de depoimento ou case fictício, nada de preço riscado, nada de promessa de resultado.</li>
-            <li><strong>Aprovação em 3 etapas:</strong> checagem ética automática, curadoria humana e ok do cliente. Nada vai ao ar sem esse ok.</li>
-            <li>Validar cada tendência em <strong>5 portões</strong>: evidência · atualidade · ciência · ética · região e nicho. Uma tendência só conta como confirmada com 2 sinais de natureza diferente.</li>
-            <li>Mapear a concorrência e montar pacotes de conteúdo para <strong>10 áreas da saúde</strong>.</li>
-          </ul>
-          <details class="det"><summary>mais decisões <svg class="i"><use href="#i-mais"/></svg></summary>
-            <ul>
-              <li>Definir os preços de lançamento, unificar a marca HERA e criar uma identidade sem cara de banco de imagem: fotos “de celular da vida real”.</li>
-              <li>Escrever as regras de texto do site: promessa de resultado é proibida. No lugar de “aumentamos seu engajamento”, o permitido é “feito para gerar alcance e engajamento”.</li>
-              <li><strong>Gastar só quando a receita justificar:</strong> aprovação pelo Notion agora, portal próprio do cliente depois.</li>
-            </ul>
-          </details>
-        </div>
-        <div class="col rv">
-          <h4><span class="ic"><svg class="i"><use href="#i-codigo"/></svg></span>Como engenheiro, eu apliquei</h4>
-          <ul>
-            <li><strong>Custo fixo zero como restrição-mãe:</strong> TypeScript num único deploy na Cloudflare (Workers e D1), sem framework e sem build, registrado no ADR-001.</li>
-            <li><strong>Segurança por padrão:</strong> CSP restritiva, SQL sempre parametrizado, validação compartilhada entre front e back e honeypot contra robô. <strong>LGPD no esquema:</strong> consentimento obrigatório e IP não guardado.</li>
-            <li><strong>Trava ética automática (guardrail):</strong> 18 regras ligadas às normas de 7 conselhos de saúde (como CFM, CFO e CFP) e ao Código de Defesa do Consumidor. Verificação por regras, sem IA decidindo: cada bloqueio aponta a regra e a norma.</li>
-            <li><strong>Fábrica de conteúdo em Node.js:</strong> a trava ética roda em cada lote, junto com o radar de tendências (Google Notícias, Wikipédia e Google Trends) e o render dos posts com checagem de contraste WCAG. Todo texto vindo de LLM é escapado e validado.</li>
-          </ul>
-          <details class="det"><summary>mais detalhes técnicos <svg class="i"><use href="#i-mais"/></svg></summary>
-            <ul>
-              <li><strong>Documentação viva:</strong> BRAIN.md com invariantes, roadmap e decisões datadas, e contratos explícitos entre arquivos.</li>
-              <li>Python ficou de fora do HERA porque exigiria um segundo servidor e quebraria o custo fixo zero.</li>
-              <li>Recorte da foto do cliente 100% local com U²-Net, sem a foto sair da máquina; posts renderizados com Edge headless.</li>
-              <li>A trava ética foi testada contra falso positivo e falso negativo.</li>
-              <li>A API só aceita JSON, com limite de 16&nbsp;KB por requisição.</li>
-            </ul>
-          </details>
-        </div>
-      </div>
-
-      <div class="hera-pe rv">
-        <p>Telas do site do HERA. Os números do celular e o painel são exemplos ilustrativos, não resultados.<br>Construído com Claude Code como par de programação. Produto, arquitetura e regras são decisões minhas.</p>
-        <span class="lk mudo"><svg class="i"><use href="#i-cadeado"/></svg>repositório privado</span>
-      </div>
-    </div>
-    <div class="prox-aba no-js-hide"><button class="btn btn-p" type="button" data-vai="2">Próximo: Acadêmicos <svg class="i"><use href="#i-seta"/></svg></button></div>
-  </div>
-
-  <!-- ABA 3 · ACADEMICOS -->
+  <!-- ABA 2 · ACADEMICOS -->
   <div class="painel" id="academicos" role="tabpanel" aria-labelledby="tab-academicos">
     <div class="painel-h">
       <div><p class="rot">Ibmec</p>
@@ -1338,7 +1251,7 @@ footer a:hover{color:#fff}
   <div class="sep" aria-hidden="true"><span><svg class="i"><use href="#i-star"/></svg></span></div>
   <div class="wrap">
   <div class="sec-h rv"><div><p class="rot">como eu construo</p><h2 id="arq-t">Arquitetura pensada<br>pra durar em produção.</h2></div>
-    <p>Sete princípios que aplico nos sistemas da InvestSmart XP e no HERA, cada um com o projeto que o comprova.</p></div>
+    <p>Seis princípios que aplico nos sistemas da InvestSmart XP, cada um com o projeto que o comprova.</p></div>
   <div class="arq" role="list">
     <div class="arq-cab" aria-hidden="true"><span></span><span>princípio</span><span>como</span><span>prova</span></div>
     <div class="pr rv" role="listitem"><span class="ic"><svg class="i"><use href="#i-raio"/></svg></span><h3>Cache pré&#8209;calculado</h3><p>Os números são calculados antes, na máquina local; a nuvem só entrega o resultado pronto.</p><span class="prova"><b>Smart Ranking</b> · painel da diretoria de 10&nbsp;s para 15&nbsp;ms; o servidor nem acessa o banco</span></div>
@@ -1346,10 +1259,9 @@ footer a:hover{color:#fff}
     <div class="pr rv" role="listitem"><span class="ic"><svg class="i"><use href="#i-camadas"/></svg></span><h3>Processamento em lote</h3><p>Um e&#8209;mail por destinatário, com prévia, log, retentativa e agendamento.</p><span class="prova"><b>Motor de comunicação</b> · mais de 64&nbsp;mil e&#8209;mails, com modo de teste</span></div>
     <div class="pr rv" role="listitem"><span class="ic"><svg class="i"><use href="#i-ramo"/></svg></span><h3>Deploy contínuo (CD)</h3><p>Cada push publica sozinho, sem passo manual; 99&nbsp;testes automatizados com pytest conferem o que já funcionava.</p><span class="prova"><b>Smart Ranking</b> · publicado no Render · testes com pytest</span></div>
     <div class="pr rv" role="listitem"><span class="ic"><svg class="i"><use href="#i-banco"/></svg></span><h3>Fonte única de dados</h3><p>Todo número sai do banco, calculado por código; a IA só redige o texto em volta.</p><span class="prova"><b>Robô no WhatsApp</b> · indicadores do Data Warehouse; a Claude API só entra fora do roteiro</span></div>
-    <div class="pr rv" role="listitem"><span class="ic"><svg class="i"><use href="#i-escudo"/></svg></span><h3>Segurança web</h3><p>CSP restritiva, SQL sempre parametrizado, honeypot contra robô e LGPD no esquema.</p><span class="prova"><b>HERA</b> · consentimento obrigatório, IP não guardado, API só com JSON de até 16&nbsp;KB</span></div>
-    <div class="pr rv" role="listitem"><span class="ic"><svg class="i"><use href="#i-alvo"/></svg></span><h3>Ética por regras</h3><p>Bloqueio por regra explícita, sem IA decidindo: cada bloqueio aponta a regra e a norma.</p><span class="prova"><b>HERA</b> · 18 regras ligadas a 7 conselhos de saúde; texto vindo de LLM é escapado e validado</span></div>
+    <div class="pr rv" role="listitem"><span class="ic"><svg class="i"><use href="#i-escudo"/></svg></span><h3>Acesso controlado</h3><p>API de leitura com token por consumidor, escopo de acesso, troca de token sem queda e limite de requisições.</p><span class="prova"><b>Smart Ranking</b> · API REST de leitura com autenticação por token</span></div>
   </div>
-  <p class="dica-desl" aria-hidden="true">deslize para o lado · 7 princípios</p>
+  <p class="dica-desl" aria-hidden="true">deslize para o lado · 6 princípios</p>
 </div></section>
 
 <!-- 5 · TRAJETORIA + CERTIFICADOS (faixa clara) ------------------------------------------ -->
@@ -1360,9 +1272,7 @@ footer a:hover{color:#fff}
     <div>
       <div class="sec-h rv" style="margin-bottom:40px"><div><p class="rot">trajetória</p><h2>Da sala de aula<br>à produção.</h2></div></div>
       <ol class="tl">
-        <li class="ti rv"><div class="d">out/2026 – atual</div><h3>Fundador e CEO <span>HERA</span></h3>
-          <p>Concebi o produto e construí o sistema: TypeScript na Cloudflare (Workers e D1), fábrica de conteúdo e trava ética automática. Pré-lançamento.</p></li>
-        <li class="ti rv"><div class="d">abr/2026 – atual</div><h3>Estagiário de Tecnologia e Dados <span>InvestSmart XP</span></h3>
+        <li class="ti rv"><div class="d">abr/2026 – atual</div><h3>Estagiário de Engenharia de Software (Back-end e Dados) <span>InvestSmart XP</span></h3>
           <p>Time de tecnologia: Smart Ranking em produção, robô de IA no WhatsApp, motor de comunicação, estudos para a diretoria e dashboards em Power BI.</p></li>
         <li class="ti rv"><div class="d">jan/2024 – dez/2027 · 6º período</div><h3>Bacharelado em Engenharia de Software <span>Ibmec</span></h3>
           <p>Projetos em IA, visão computacional, mobile, web e back-end.</p></li>
@@ -1420,7 +1330,7 @@ footer a:hover{color:#fff}
   <div class="wrap"><div class="contato rv">
     <p class="rot">vamos conversar</p>
     <h2 style="margin-top:16px">Tem um problema travando o&nbsp;seu time? <b>Eu quero resolver.</b></h2>
-    <p>Aberto a oportunidades em engenharia de software, dados e IA, e a conversas sobre o HERA. Me conta o problema e o contexto.</p>
+    <p>Aberto a oportunidades em engenharia de software, dados e IA. Me conta o problema e o contexto.</p>
     <div class="acoes">
       <a class="btn btn-p mag" href="https://wa.me/5521990200770?text=Ol%C3%A1%2C%20Eduardo!%20Vim%20pelo%20seu%20portf%C3%B3lio%20e%20queria%20conversar%20sobre..." target="_blank" rel="noopener"><svg class="i i-wa"><use href="#i-wa"/></svg>Chamar no WhatsApp</a>
       <span class="email"><a href="mailto:dudujpontes@gmail.com?subject=Contato%20pelo%20portf%C3%B3lio"><svg class="i"><use href="#i-mail"/></svg>dudujpontes@gmail.com</a><button type="button" id="copiar" aria-label="Copiar e-mail" title="Copiar e-mail"><svg class="i"><use href="#i-copia"/></svg></button></span>
@@ -1593,12 +1503,12 @@ footer a:hover{color:#fff}
   });
 
   // ---- abas de projetos ---------------------------------------------------------
-  // Sem JS os tres paineis aparecem empilhados. Com JS so o ativo aparece; um
-  // link para algo dentro de um painel fechado (#hera, #robo, #disparos...)
+  // Sem JS os dois paineis aparecem empilhados. Com JS so o ativo aparece; um
+  // link para algo dentro de um painel fechado (#robo, #disparos...)
   // abre a aba certa antes de rolar.
   var abas = [].slice.call(document.querySelectorAll('.aba'));
   var paineis = abas.map(function(t){ return document.getElementById(t.getAttribute("aria-controls")); });
-  var nomesAba = ["InvestSmart XP", "HERA", "Acadêmicos"];
+  var nomesAba = ["InvestSmart XP", "Acadêmicos"];
   var abaProx = document.getElementById("aba-prox"), abaPos = document.getElementById("aba-pos"), abaProxT = document.getElementById("aba-prox-t");
   function ativar(k, foco){
     abas.forEach(function(t, i){
@@ -1722,7 +1632,7 @@ footer a:hover{color:#fff}
   lbDica.textContent = temMouse ? "clique na imagem para ver em tamanho real" : "toque para ampliar";
   // a dica das abas tambem fala em "toque" quando nao ha mouse
   var dicaAbas = document.querySelector(".dica-abas");
-  if (dicaAbas && !temMouse) dicaAbas.lastChild.textContent = "Toque nas abas para ver também o HERA e os Acadêmicos.";
+  if (dicaAbas && !temMouse) dicaAbas.lastChild.textContent = "Toque na aba ao lado para ver também os Acadêmicos.";
   // no toque a dica vira botao com lupa, e as legendas da galeria falam em "toque"
   if (!temMouse) {
     lb.classList.add("toque");
