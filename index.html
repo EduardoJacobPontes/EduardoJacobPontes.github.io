@@ -994,15 +994,16 @@ footer a:hover{color:#fff}
 <section id="projetos" class="light">
   <!-- sem separador aqui: a propria faixa do letreiro ja faz a transicao -->
   <div class="wrap">
-  <div class="sec-h sec-disp rv"><div><p class="rot">portfólio</p><h2>Projetos.</h2><p class="sub-h">Separados por onde nasceram, em 2 abas.</p><p class="dica-abas"><svg class="i" aria-hidden="true"><use href="#i-seta-b"/></svg>Clique na aba ao lado para ver também os Acadêmicos.</p></div></div>
+  <div class="sec-h sec-disp rv"><div><p class="rot">portfólio</p><h2>Projetos.</h2><p class="sub-h">Separados por onde nasceram, em 3 abas.</p><p class="dica-abas"><svg class="i" aria-hidden="true"><use href="#i-seta-b"/></svg>Clique nas abas para ver também os Próprios e os Acadêmicos.</p></div></div>
   </div>
 
   <div class="abas-barra"><div class="wrap abas-linha">
     <div class="abas" role="tablist" aria-label="Grupos de projetos">
       <button class="aba" role="tab" id="tab-investsmart" aria-controls="investsmart" aria-selected="true"><span class="a-ic" aria-hidden="true"><svg class="i"><use href="#i-maleta"/></svg></span><span class="a-tx"><span>InvestSmart<span class="so-pc"> XP</span></span><span class="ct">6 projetos</span></span></button>
+      <button class="aba nao-vista" role="tab" id="tab-proprios" aria-controls="proprios" aria-selected="false" tabindex="-1"><span class="a-ic" aria-hidden="true"><svg class="i"><use href="#i-raio"/></svg></span><span class="a-tx"><span>Próprios</span><span class="ct">1 projeto</span></span></button>
       <button class="aba nao-vista" role="tab" id="tab-academicos" aria-controls="academicos" aria-selected="false" tabindex="-1"><span class="a-ic" aria-hidden="true"><svg class="i"><use href="#i-capelo"/></svg></span><span class="a-tx"><span>Acadêmicos</span><span class="ct">13 projetos</span></span></button>
     </div>
-    <button class="aba-prox" type="button" id="aba-prox"><span class="pos" id="aba-pos">1 de 2</span><span id="aba-prox-t">Próximo: Acadêmicos</span><svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></button>
+    <button class="aba-prox" type="button" id="aba-prox"><span class="pos" id="aba-pos">1 de 3</span><span id="aba-prox-t">Próximo: Próprios</span><svg class="i" aria-hidden="true"><use href="#i-seta"/></svg></button>
   </div></div>
 
   <div class="wrap">
@@ -1147,10 +1148,54 @@ footer a:hover{color:#fff}
       </article>
     </div>
     <div class="mais"><button class="btn btn-g no-js-hide" data-abre="inv" aria-expanded="false">Ver mais 2 projetos <svg class="i"><use href="#i-seta-b"/></svg></button></div>
-    <div class="prox-aba no-js-hide"><button class="btn btn-p" type="button" data-vai="1">Próximo: Acadêmicos <svg class="i"><use href="#i-seta"/></svg></button></div>
+    <div class="prox-aba no-js-hide"><button class="btn btn-p" type="button" data-vai="1">Próximo: Próprios <svg class="i"><use href="#i-seta"/></svg></button></div>
   </div>
 
-  <!-- ABA 2 · ACADEMICOS -->
+  <!-- ABA 2 · PROPRIOS -->
+  <div class="painel" id="proprios" role="tabpanel" aria-labelledby="tab-proprios">
+    <div class="painel-h">
+      <div><p class="rot">por conta própria</p>
+      <p>Produto meu, fora do trabalho e da faculdade, da pesquisa de mercado ao site publicado.</p></div>
+    </div>
+
+    <article class="card destaque inv rv" id="indicou">
+      <div class="galeria um"><div class="gruda">
+        <a class="shot" href="img/projetos/indicou.jpg" data-lb="indicou" data-cap="Indicou · página inicial"><img src="img/projetos/indicou.jpg" alt="Página inicial da Indicou, com o título A IA indica a sua loja de móveis? e um exemplo de resposta da IA com três concorrentes" width="1600" height="1000" loading="lazy"><span class="zoom"><svg class="i"><use href="#i-lupa"/></svg></span></a>
+        <p class="cap">página inicial · clique para&nbsp;ampliar</p>
+        <ol class="fluxo" aria-label="Como funciona, em 3 passos">
+          <li><b>Mede</b><span>As mesmas perguntas, feitas antes e depois.</span></li>
+          <li><b>Confere</b><span>Cada nome citado fica ligado ao trecho da resposta.</span></li>
+          <li><b>Mostra</b><span>Um painel compara o antes e o depois.</span></li>
+        </ol>
+      </div></div>
+      <div class="corpo">
+        <span class="status vivo" style="align-self:flex-start"><i></i>no ar · em validação</span>
+        <h3>Indicou<span>Mede se a IA do Google e o ChatGPT indicam uma loja de móveis.</span></h3>
+        <dl class="pfr">
+          <div><dt>Problema</dt><dd>Quem procura móvel planejado já pergunta à IA, e ela responde com poucos nomes. O dono da loja não sabe se o dele está entre eles.</dd></div>
+          <div><dt>O que fiz</dt><dd>Idealizei o produto, pesquisei o mercado e desenhei a oferta. Com o Claude Code, construí o programa que organiza as perguntas, confere as respostas, aponta o que corrigir e monta o painel de antes e depois. Também publiquei o site.</dd></div>
+          <div><dt>Em números</dt><dd>
+            <div class="res">
+              <div><b>189</b><span>respostas da IA do Google analisadas</span></div>
+              <div><b>130</b><span>lojas de móveis mapeadas</span></div>
+              <div><b>55 testes</b><span>automatizados</span></div>
+              <div><b>0</b><span>dependências no programa em Python</span></div>
+            </div></dd></div>
+        </dl>
+        <ul class="tags"><li>Python</li><li>SQLite</li><li>JavaScript</li><li>HTML e CSS</li><li>Cloudflare Workers</li><li>Claude Code</li></ul>
+        <details class="det"><summary>detalhes técnicos <svg class="i"><use href="#i-mais"/></svg></summary>
+          <ul>
+            <li>Cada envio ao GitHub publica o site sozinho na Cloudflare.</li>
+            <li>A resposta original da IA fica guardada e nunca é alterada.</li>
+            <li>Trava de honestidade: indicação sem o trecho da resposta, ou sem print ou link, o painel não aceita.</li>
+          </ul></details>
+        <div class="rodape-card"><a class="lk" href="https://indicou.dudujpontes.workers.dev/" target="_blank" rel="noopener">site no ar <svg class="i"><use href="#i-seta-ext"/></svg></a><span class="lk mudo"><svg class="i"><use href="#i-cadeado"/></svg>repositório privado</span></div>
+      </div>
+    </article>
+    <div class="prox-aba no-js-hide"><button class="btn btn-p" type="button" data-vai="2">Próximo: Acadêmicos <svg class="i"><use href="#i-seta"/></svg></button></div>
+  </div>
+
+  <!-- ABA 3 · ACADEMICOS -->
   <div class="painel" id="academicos" role="tabpanel" aria-labelledby="tab-academicos">
     <div class="painel-h">
       <div><p class="rot">Ibmec</p>
@@ -1517,7 +1562,7 @@ footer a:hover{color:#fff}
   // abre a aba certa antes de rolar.
   var abas = [].slice.call(document.querySelectorAll('.aba'));
   var paineis = abas.map(function(t){ return document.getElementById(t.getAttribute("aria-controls")); });
-  var nomesAba = ["InvestSmart XP", "Acadêmicos"];
+  var nomesAba = ["InvestSmart XP", "Próprios", "Acadêmicos"];
   var abaProx = document.getElementById("aba-prox"), abaPos = document.getElementById("aba-pos"), abaProxT = document.getElementById("aba-prox-t");
   function ativar(k, foco){
     abas.forEach(function(t, i){
